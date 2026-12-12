@@ -1,0 +1,7 @@
+{
+  "dialogo.bienvenida": {
+    "sounds": [
+      { "name": "cientifico:dialogo/bienvenida", "stream": true }
+    ]
+  }
+}
