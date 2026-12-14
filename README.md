@@ -1,1 +1,0 @@
-# cientifico-evento-mod
