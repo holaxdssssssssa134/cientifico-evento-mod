@@ -1,0 +1,156 @@
+{
+  "dialogo.bienvenida": {
+    "sounds": [
+      {
+        "name": "cientifico:dialogo/bienvenida",
+        "stream": true
+      }
+    ]
+  },
+  "efecto.latido": {
+    "sounds": [
+      "cientifico:latido"
+    ]
+  },
+  "efecto.rugido": {
+    "sounds": [
+      "cientifico:rugido"
+    ]
+  },
+  "efecto.rugido2": {
+    "sounds": [
+      "cientifico:rugido2"
+    ]
+  },
+  "efecto.grieta": {
+    "sounds": [
+      "cientifico:grieta"
+    ]
+  },
+  "efecto.zarpazo": {
+    "sounds": [
+      "cientifico:zarpazo"
+    ]
+  },
+  "efecto.drone": {
+    "sounds": [
+      {
+        "name": "cientifico:drone",
+        "stream": true
+      }
+    ]
+  },
+  "efecto.susurros": {
+    "sounds": [
+      "cientifico:susurros"
+    ]
+  },
+  "efecto.cierre": {
+    "sounds": [
+      "cientifico:cierre"
+    ]
+  },
+  "dialogo.rompercielo": {
+    "sounds": [
+      {
+        "name": "cientifico:dialogo/rompercielo",
+        "stream": true
+      }
+    ]
+  },
+  "dialogo.desertora": {
+    "sounds": [
+      {
+        "name": "cientifico:dialogo/desertora",
+        "stream": true
+      }
+    ]
+  },
+  "efecto.cielo_azul": {
+    "sounds": [
+      "cientifico:cielo_azul"
+    ]
+  },
+  "efecto.cupula": {
+    "sounds": [
+      "cientifico:cupula"
+    ]
+  },
+  "efecto.corazon": {
+    "sounds": [
+      "cientifico:corazon"
+    ]
+  },
+  "efecto.campanillas": {
+    "sounds": [
+      "cientifico:campanillas"
+    ]
+  },
+  "efecto.flashback": {
+    "sounds": [
+      "cientifico:flashback"
+    ]
+  },
+  "efecto.cielo_rompe": {
+    "sounds": [
+      "cientifico:cielo_rompe"
+    ]
+  },
+  "efecto.trueno_cielo": {
+    "sounds": [
+      "cientifico:trueno_cielo"
+    ]
+  },
+  "efecto.guerra_rayo": {
+    "sounds": [
+      "cientifico:guerra_rayo"
+    ]
+  },
+  "efecto.voto_malo": {
+    "sounds": [
+      "cientifico:voto_malo"
+    ]
+  },
+  "efecto.voto_bueno": {
+    "sounds": [
+      "cientifico:voto_bueno"
+    ]
+  },
+  "efecto.clic": {
+    "sounds": [
+      "cientifico:clic"
+    ]
+  },
+  "efecto.ambiente_buena": {
+    "sounds": [
+      {
+        "name": "cientifico:ambiente_buena",
+        "stream": true
+      }
+    ]
+  },
+  "efecto.lab_malo": {
+    "sounds": [
+      {
+        "name": "cientifico:lab_malo",
+        "stream": true
+      }
+    ]
+  },
+  "efecto.lab_bueno": {
+    "sounds": [
+      {
+        "name": "cientifico:lab_bueno",
+        "stream": true
+      }
+    ]
+  },
+  "efecto.guerra_ambiente": {
+    "sounds": [
+      {
+        "name": "cientifico:guerra_ambiente",
+        "stream": true
+      }
+    ]
+  }
+}
